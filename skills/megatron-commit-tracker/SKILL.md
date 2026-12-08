@@ -86,8 +86,8 @@ Also include a compact table of:
 
 Pass the normalized `change-set` to:
 
-- [$megatron-change-analyzer](/Users/wangjinyi/.codex/skills/megatron-change-analyzer/SKILL.md) for feature evolution and change classification
-- [$megatron-impact-mapper](/Users/wangjinyi/.codex/skills/megatron-impact-mapper/SKILL.md) only after change analysis has identified relevant events
+- [$megatron-change-analyzer](../megatron-change-analyzer/SKILL.md) for feature evolution and change classification
+- [$megatron-impact-mapper](../megatron-impact-mapper/SKILL.md) only after change analysis has identified relevant events
 
 ## References
 
