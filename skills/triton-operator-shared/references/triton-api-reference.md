@@ -360,7 +360,7 @@ Ascend 专用数学库。导入方式: `from triton.language.extra.ascend import
 | `libdevice.cyl_bessel_i0` | `cyl_bessel_i0(x)` | 第一类修正贝塞尔函数，0 阶 |
 | `libdevice.erfinv` | `erfinv(x)` | 反误差函数。输入范围: (-1, 1) |
 | `libdevice.gamma` | `gamma(x)` | Gamma 函数 |
-| `libdevice.lgamma` | `lgamma(x)` | 对数 Gamma 函数: log(|Gamma(x)|) |
+| `libdevice.lgamma` | `lgamma(x)` | 对数 Gamma 函数: log(\|Gamma(x)\|) |
 
 ---
 
