@@ -328,6 +328,6 @@ core_count = props.vector_core_num
 |------|------|---------|
 | other值选择 | 索引加载误加载 | 使用超出有效范围的值 |
 | mask混用 | 精度问题或越界 | load/store使用各自的mask |
-| 逻辑运算符 | 精度问题 | 使用&/|而非and/or |
+| 逻辑运算符 | 精度问题 | 使用&\|而非and/or |
 | int64类型 | 性能下降 | 转换为int32 |
 | UB溢出 | 编译失败 | 使用Tiling策略 |
