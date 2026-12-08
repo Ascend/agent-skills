@@ -96,4 +96,4 @@ Produce a structured report with one event per feature or migration-relevant cha
 
 - Read [change-taxonomy.md](./references/change-taxonomy.md) before labeling events.
 - Run [build_feature_events.py](./scripts/build_feature_events.py) when you need a deterministic first-pass event file that preserves primary commits, upstream changed files, and implementation units.
-- Hand migration-relevant events to [$megatron-impact-mapper](/Users/wangjinyi/.codex/skills/megatron-impact-mapper/SKILL.md).
+- Hand migration-relevant events to [$megatron-impact-mapper](../megatron-impact-mapper/SKILL.md).

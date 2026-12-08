@@ -97,4 +97,4 @@ Produce an `impact_report` with:
 - Run [resolve_branch_alignment.py](./scripts/resolve_branch_alignment.py) to deterministically classify a branch pair as `strict`, `exploration`, or `unresolved`.
 - Run [scan_mindspeed_paths.py](./scripts/scan_mindspeed_paths.py) to search the official MindSpeed repository on a specific branch for likely adaptation points using feature names, file names, symbols, or config keys.
 - Run [map_implementation_targets.py](./scripts/map_implementation_targets.py) to convert upstream implementation units into local MindSpeed implementation targets before patch generation.
-- Hand off only approved items to [$megatron-migration-generator](/Users/wangjinyi/.codex/skills/megatron-migration-generator/SKILL.md).
+- Hand off only approved items to [$megatron-migration-generator](../megatron-migration-generator/SKILL.md).
