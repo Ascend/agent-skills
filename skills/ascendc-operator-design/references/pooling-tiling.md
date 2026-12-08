@@ -209,7 +209,7 @@ int64_t tailLength = totalSpatial / usedCoreNum;
 | dataLocal | (windowWNum * sw + kw - 1) * alignC * sizeof(T) | 输入数据空间 |
 | castLocal | (windowWNum * sw + kw - 1) * alignC * sizeof(float) | cast数据缓冲 |
 | sumBufLocal/maxBufLocal | windowWNum * alignC * sizeof(float) | 累加求和/最大值空间 |
-| indiceLocal | windowWNum * sizeof(float) | 索引空间 | // maxpool专用
+| indiceLocal | windowWNum * sizeof(float) | 索引空间（maxpool 专用） |
 
 ### 通道对齐处理
 
