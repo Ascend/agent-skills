@@ -134,7 +134,7 @@ AscendC::Cast(dstLocal, srcLocal, AscendC::RoundMode::CAST_RINT, count);
 
 ### 常用转换组合
 | 源类型 → 目的类型 | 推荐 RoundMode | 场景 |
-|--------|----------|--------------------------|
+|-------------------|-----------------|------|
 | half → float | CAST_NONE | 升精度（无损） |
 | bfloat16 → float | CAST_NONE | 升精度（无损） |
 | float → half | CAST_ROUND | 降精度（通用） |
